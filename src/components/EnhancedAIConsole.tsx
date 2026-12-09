@@ -322,7 +322,7 @@ const EnhancedAIConsole: React.FC<EnhancedAIConsoleProps> = ({
 
       } else {
         // Demo mode with enhanced simulation
-        const simulatedResponse = await this.generateEnhancedDemo(currentInput);
+        const simulatedResponse = await generateEnhancedDemo(currentInput);
         setMessages(prev => [...prev, simulatedResponse]);
       }
 

@@ -15,7 +15,8 @@ import {
   Eye,
   Sparkles,
   Info,
-  DollarSign
+  DollarSign,
+  AlertTriangle
 } from 'lucide-react';
 import { personalizedGoalService } from '../services/personalizedGoalService';
 import { Goal } from '../types/goals';
@@ -60,6 +61,7 @@ const PersonalizedGoalRecommendations: React.FC<PersonalizedGoalRecommendationsP
 
   // Cleanup on unmount
   useEffect(() => {
+    isMountedRef.current = true;
     return () => {
       isMountedRef.current = false;
     };
